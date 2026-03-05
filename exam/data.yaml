@@ -1,0 +1,7 @@
+# กำหนดเส้นทางไปหาโฟลเดอร์รูปภาพ
+train: dataset/images
+val: dataset/images
+
+# จำนวนคลาสและชื่อคลาส (ต้องเรียงตามตอนที่สร้างในเว็บ Make Sense)
+nc: 1
+names: ['Nattapong']
